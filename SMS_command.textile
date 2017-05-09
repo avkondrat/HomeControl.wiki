@@ -8,6 +8,6 @@
 // описание команд
 // [cmdON][cmdON][cmdON] - постановка на охрану, [cmdOFF][cmdOFF][cmdOFF] - снятие с охраны
 // [mCMD1][номер канала][mCMD2][значение] - установка значения термостатирования
-// [mCMD1][номер канала][mCMD2][cmdONcmdON][cmdONcmdON] - канал включить
-// [mCMD1][номер канала][mCMD2][cmdOFFcmdOFF][cmdOFFcmdOFF] - канал выключить 
+// [mCMD1][номер канала][mCMD2][cmdON][cmdON] - канал включить
+// [mCMD1][номер канала][mCMD2][cmdOFF][cmdOFF] - канал выключить
 // [cmdSTAT] - запрос статуса
