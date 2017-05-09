@@ -1,3 +1,16 @@
+#define pin_GUARD_in    3 // петля + GND
+#define pin_GUARD_led   11 // световой оповещатель + GND
+#define pin_GUARD_horn  10 // звуковой оповещатель + GND
+#define pin_BAT_in      16 // 16 - A2 номер входа контроля BAT
+#define i_count_HORN    40 // количество циклов работы сирены. если 10 то 15 секунд
+#define iDiff           1  // зазор на устранение дребезга термостатирования 
+#define mOFF            "OFF" // отключено
+#define mON             "ON" // включено
+#define mERR            "ERR" // ошибка
+#define mXX             "XX" // не определено
+#define mCOUNT          B00010000 //счетчик основновного цикла. все/большие значения канала
+#define inVERT          "!" //знак инверсии на экране
+
 //символы управления
 #define mCMD1           '#' // префикс номера канала
 #define mCMD2           ':' // префикс номера канала
