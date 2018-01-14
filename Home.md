@@ -1,10 +1,15 @@
 Устройство предназначено для контроля и управления различным оборудованием пользователя. Взаимодействие с устройством может быть как с [панели управления](https://github.com/avkondrat/HomeControl/blob/Test/IMG/img_1.jpg), так и с использованием 
-<a href="/avkondrat/HomeControl/wiki/Description-of-control-commands" class="wiki-page-link">смс команд</a>. Базовая версия ограничена шестью каналами управления.
+<a href="/avkondrat/HomeControl/wiki/Description-of-control-commands" class="wiki-page-link">смс команд</a>. Базовая версия ограничена шестью каналами управления. Ознакомьтесь с подробным [описанием](/avkondrat/HomeControl/wiki/Device-description).
 
-В составе устройства используются готовые компоненты, что существенно упрощает сборку. Ознакомьтесь со схемой устройства.
+В составе устройства используются готовые компоненты, что существенно упрощает сборку:
+* [MCU](https://github.com/avkondrat/HomeControl/blob/Test/IMG/img_arduino-pro-mini.jpg)
+* [GSM](https://github.com/avkondrat/HomeControl/blob/Test/IMG/img_SIM800L_ROHS.jpg)
+* [OLED](https://github.com/avkondrat/HomeControl/blob/Test/IMG/img_OLED_I2C.jpg)
 
-Программа контроллера тестировалась с Arduino UNO, nano, mini на базе 328 чипа и 5-ти вольтовой версиях.
-Финальная редакция устройства на базе Arduino mini имеет несколько инсталляций c бесперебойной работой в течении года. При повторении обратите внимание на корректную работу WD вашего контроллера. 
+Ознакомьтесь [схемой устройства](https://github.com/avkondrat/HomeControl/blob/Test/IMG/SH.png).
+
+[Программа контроллера](https://github.com/avkondrat/HomeControl) тестировалась с Arduino UNO, nano, mini на базе 328 чипа и 5-ти вольтовой версиях.
+Финальная редакция устройства на базе Arduino mini pro имеет несколько инсталляций c бесперебойной работой в течении года. При настройке обратите внимание на корректную работу WD вашего контроллера. 
 
 
 
