@@ -17,3 +17,7 @@
 * [Basic Assignments](/avkondrat/HomeControl/wiki/Basic-Assignments)
 * [Description of control commands](/avkondrat/HomeControl/wiki/Description-of-control-commands)
 * [Example of installation in 3DIN box](/avkondrat/HomeControl/wiki/Example-of-installation-in-3DIN-box)
+
+Сложность проекта: medium
+
+Рассматриваются предложения коммерческой реализации и развития с учетом IoT тренда.
