@@ -14,5 +14,5 @@
 Дополнительны материалы WiKi:
 * [Basic screen views](/avkondrat/HomeControl/wiki/Basic-screen-views)
 * [Basic Assignments](/avkondrat/HomeControl/wiki/Basic-Assignments)
-* [Description of control command](/avkondrat/HomeControl/wiki/Description-of-control-command)
+* [Description of control command](/avkondrat/HomeControl/wiki/Description-of-control-commands)
 * [Example of installation in 3DIN box](/avkondrat/HomeControl/wiki/Example-of-installation-in-3DIN-box)
