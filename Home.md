@@ -1,5 +1,5 @@
 Устройство предназначено для контроля и управления различным оборудованием пользователя. Взаимодействие с устройством может быть как с [панели управления](https://github.com/avkondrat/HomeControl/blob/Test/IMG/img_1.jpg), так и с использованием 
-<a href="/avkondrat/HomeControl/wiki/Description-of-control-commands" class="wiki-page-link">смс команд</a>. Базовая версия ограничена шестью каналами управления. Ознакомьтесь с подробным [описанием](/avkondrat/HomeControl/wiki/Device-description).
+<a href="/avkondrat/HomeControl/wiki/Description-of-control-commands" class="wiki-page-link">смс команд</a>. Базовая версия ограничена шестью каналами управления. Питание устройства осуществляется от источника бесперебойного питания на 12 вольт. Ознакомьтесь с подробным [описанием](/avkondrat/HomeControl/wiki/Device-description).
 
 В составе устройства используются готовые компоненты, что существенно упрощает сборку:
 * [MCU](https://github.com/avkondrat/HomeControl/blob/Test/IMG/img_arduino-pro-mini.jpg)
