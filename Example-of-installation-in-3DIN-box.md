@@ -1,0 +1,8 @@
+![](https://github.com/avkondrat/HomeControl/blob/Test/IMG/img_1.jpg)
+![](https://github.com/avkondrat/HomeControl/blob/Test/IMG/img_2.jpg)
+![](https://github.com/avkondrat/HomeControl/blob/Test/IMG/img_3.jpg)
+![](https://github.com/avkondrat/HomeControl/blob/Test/IMG/img_4.jpg)
+![](https://github.com/avkondrat/HomeControl/blob/Test/IMG/img_5.jpg)
+![](https://github.com/avkondrat/HomeControl/blob/Test/IMG/img_6.jpg)
+![](https://github.com/avkondrat/HomeControl/blob/Test/IMG/img_7.jpg)
+![](https://github.com/avkondrat/HomeControl/blob/Test/IMG/img_8.jpg)
