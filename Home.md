@@ -12,7 +12,7 @@
 [Программа контроллера](https://github.com/avkondrat/HomeControl) тестировалась с Arduino UNO, nano, mini на базе 328 чипа и 5-ти вольтовой версиях.
 Финальная редакция устройства на базе Arduino mini pro имеет несколько инсталляций c бесперебойной работой в течении года. При настройке обратите внимание на корректную работу WD вашего контроллера. 
 
-Дополнительны материалы WiKi:
+Дополнительные материалы WiKi:
 * [Basic screen views](/avkondrat/HomeControl/wiki/Basic-screen-views)
 * [Basic Assignments](/avkondrat/HomeControl/wiki/Basic-Assignments)
 * [Description of control commands](/avkondrat/HomeControl/wiki/Description-of-control-commands)
