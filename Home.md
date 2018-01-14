@@ -2,9 +2,6 @@
 
   <ul class="wiki-pages" data-filterable-for="wiki-pages-filter" data-filterable-type="substring">
     <li>
-      <strong><a href="/avkondrat/HomeControl/wiki" class="wiki-page-link">Home</a></strong>
-    </li>
-    <li>
       <strong><a href="/avkondrat/HomeControl/wiki/Basic-Assignments" class="wiki-page-link">Basic Assignments</a></strong>
     </li>
     <li>
