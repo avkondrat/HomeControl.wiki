@@ -5,6 +5,7 @@
 * [MCU](https://github.com/avkondrat/HomeControl/blob/Test/IMG/img_arduino-pro-mini.jpg)
 * [GSM](https://github.com/avkondrat/HomeControl/blob/Test/IMG/img_SIM800L_ROHS.jpg)
 * [OLED](https://github.com/avkondrat/HomeControl/blob/Test/IMG/img_OLED_I2C.jpg)
+* [DC-DC](https://github.com/avkondrat/HomeControl/blob/Test/IMG/img_DC-DC.jpg)
 
 Ознакомьтесь [схемой устройства](https://github.com/avkondrat/HomeControl/blob/Test/IMG/SH.png).
 
